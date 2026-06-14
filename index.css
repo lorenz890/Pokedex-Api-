@@ -1,0 +1,94 @@
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.pokedex {
+    text-align: center;
+    background: linear-gradient(145deg, #c00, #900);
+    width: 420px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.7);
+}
+
+
+.pokedex h1 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+
+.pokedex input {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    width: 70%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+.datos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.pantalla {
+    background-color: #111;
+    border: 5px solid #333;
+    border-radius: 15px;
+    width: 180px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 0 10px black;
+}
+
+
+.pantalla img {
+    width: 120px;
+    image-rendering: pixelated; /* estilo retro */
+}
+
+
+.stats {
+    background-color: #5a0000;
+    border-radius: 15px;
+    padding: 10px;
+    width: 180px;
+    color: white;
+    text-align: left;
+    box-shadow: inset 0 0 10px black;
+}
+
+
+.estadisticas {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+
+.stats hr {
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+
+.pokedex input:focus {
+    box-shadow: 0 0 8px white;
+}
+
+

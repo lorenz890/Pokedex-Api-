@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>    
+
+    <form onsubmit="buscarPokemon(event)">
+        <div class="pokedex">
+
+            <h1>Pokedex</h1>
+
+            
+            <input 
+                type="text" 
+                id="pokemonInput" 
+                placeholder="Ingresa nombre o número"
+                required
+            >
+
+            <div class="datos">
+                
+               
+                <div class="pantalla">
+                    <img id="imagenPokemon" src="" alt="Pokemon">
+                </div>  
+
+               
+                <div class="stats">
+
+                    <p class="estadisticas">
+                        Nombre: <span id="nombre">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Tipo: <span id="tipo">---</span>
+                    </p>
+
+                    <hr>
+
+                    <p class="estadisticas">
+                        HP: <span id="hp">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Ataque: <span id="ataque">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Defensa: <span id="defensa">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Ataque Especial: <span id="ataqueEspecial">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Defensa Especial: <span id="defensaEspecial">---</span>
+                    </p>
+
+                    <p class="estadisticas">
+                        Velocidad: <span id="velocidad">---</span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </form>
+
+    
+    <script src="index.js"></script>
+
+</body>
+</html>
